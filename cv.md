@@ -8,7 +8,15 @@ Email: tromersebastian@gmail.com | LinkedIn: https://www.linkedin.com/in/tromers
 
 ## Executive Summary
 
-Electronics Engineer and Software System Architect with **11+ years of professional experience in Germany** designing embedded software platforms, real-time firmware, and communication protocols across automotive and industrial domains. Experienced in translating stakeholder requirements into maintainable architectures (**ASPICE SWE.3-SWE.5, Clean Architecture, PlantUML**), daily-driving **Linux**, and delivering production systems in **C, C++17, Python, Rust, and QNX** with interdisciplinary international teams.
+Electronics Engineer and Software System Architect with **11+ years of professional experience in Germany** designing embedded software platforms, real-time firmware, and communication protocols across automotive and industrial domains. Experienced in translating stakeholder requirements into maintainable architectures (**ASPICE SWE.3-SWE.5, Clean Architecture, PlantUML**), daily-driving **Linux**, and delivering production systems in **C, C++17, Python, Rust, and QNX** with interdisciplinary international teams. Currently driving AI-augmented engineering in Elektrobit's **Accelerate AI / Nexus** team - building agentic workflows, organization-level AI frameworks, and custom developer tooling such as a **VS Code plugin for ASPICE traceability**.
+
+---
+
+## AI-Augmented Engineering & Agentic Workflows
+
+- **Accelerate AI / Nexus (Elektrobit, Nov 2026 - Present):** Member of a dedicated team building AI-intensive tools and workflows to automate repetitive engineering work, identifying organization-level AI use cases, and defining common frameworks and ways of working. Built a **VS Code plugin** to solve **ASPICE traceability** across software projects.
+- **Coding Harnesses & Agents:** Hands-on experience with **GitHub Copilot**, **Antigravity**, **Claude Code**, and **PI** coding harnesses.
+- **Workflows & Skills:** Actively using **Matt Pocock's agent skills**, prior experience with **GitHub Spec-Kit**, and currently exploring **pstack**.
 
 ---
 
@@ -27,7 +35,12 @@ Electronics Engineer and Software System Architect with **11+ years of professio
 
 ### Senior Software Engineer & Software Architect - Elektrobit Automotive GmbH
 *Jul 2018 - Present (8+ years) | Hannover / Braunschweig Region, Germany (Hybrid)*  
-*Progression: Software Engineer (Jul 2018 - Apr 2021) -> Senior Software Engineer (Apr 2021 - Present)*
+*Progression: Software Engineer (Jul 2018 - Apr 2021) -> Senior Software Engineer (Apr 2021 - Present) | Accelerate AI / Nexus (Nov 2026 - Present)*
+
+**Accelerate AI / Nexus - AI Engineering Tooling & Organization-Level Workflows (Nov 2026 - Present)**
+- Building tools and workflows with intensive AI use to automate repetitive engineering work across teams.
+- Designed and implemented a custom **VS Code plugin** to solve **ASPICE traceability** in automotive software projects.
+- Identifying organization-level AI use cases and defining common frameworks and standardized ways of working.
 
 **Automotive HMI Platform & Notification System (Software Architect)**
 - Served as Software Architect responsible for **ASPICE SWE.3, SWE.4, and SWE.5** deliverables, applying **Clean Architecture** principles and authoring Software Detailed Design documentation using **PlantUML** in compliance with automotive engineering quality processes.

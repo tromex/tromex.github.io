@@ -415,6 +415,47 @@ button:focus-visible {
   color: var(--text-muted);
 }
 
+/* AI Spotlight Card */
+.ai-spotlight {
+  background: linear-gradient(135deg, var(--bg-elevated) 0%, color-mix(in srgb, var(--bg-accent-soft) 55%, var(--bg-elevated)) 100%);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border));
+  border-radius: var(--radius-md);
+  padding: 22px 26px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ai-spotlight-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 18px 24px;
+  align-items: start;
+}
+
+.ai-spotlight p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14.5px;
+}
+
+.ai-spotlight-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-group-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+
 /* Competency Bento Grid */
 .skills-grid {
   display: grid;
@@ -707,6 +748,9 @@ button:focus-visible {
 }
 
 @media (max-width: 860px) {
+  .ai-spotlight-grid {
+    grid-template-columns: 1fr;
+  }
   .metrics-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -860,6 +904,21 @@ button:focus-visible {
   .tag {
     font-size: 7.5pt;
     padding: 1.5pt 5pt;
+  }
+
+  .ai-spotlight {
+    padding: 10pt 12pt;
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .ai-spotlight-grid {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 10pt;
+  }
+
+  .ai-spotlight p {
+    font-size: 9pt;
   }
 
   .exp-card,

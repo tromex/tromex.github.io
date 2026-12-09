@@ -20,6 +20,7 @@
 - [HTML CV (German)](https://tromex.github.io/index-de.html): German version (Lebenslauf) with embedded Schema.org JSON-LD.
 
 ## Core Qualifications Summary
+- **AI-Augmented Engineering (Accelerate AI / Nexus, Nov 2026 - Present):** Building AI-intensive engineering tools and workflows, organization-level AI adoption frameworks, and a custom VS Code plugin for ASPICE traceability. Hands-on with GitHub Copilot, Antigravity, Claude Code, PI coding harnesses, Matt Pocock skills, GitHub Spec-Kit, and exploring pstack.
 - **Architecture & Processes:** Software System Architecture, Clean Architecture, ASPICE (SWE.3, SWE.4, SWE.5), PlantUML / UML, requirements analysis.
 - **Languages:** C, C++11/C++17, Python, Rust, Zig, Go, C#, JavaScript, SQL, PIC Assembly.
 - **Embedded & RTOS:** Embedded Linux (Ubuntu), QNX Neutrino v7, RIOT-OS, eCos 3.0, NVIDIA Jetson Nano, Microchip PIC16/18, Atmel AVR.
