@@ -1,0 +1,29 @@
+# Sebastián Tromer - Software System Architect & Senior Embedded Systems Engineer
+
+> Curriculum Vitae of Sebastián Tromer, based in Laatzen, Lower Saxony, Germany (valid German work authorization; open to ~20% travel). 11+ years of professional embedded systems and software architecture experience in Germany across automotive and industrial domains.
+
+## Quick Facts
+- **Name:** Sebastián Tromer
+- **Role:** Software System Architect & Senior Embedded Software Engineer
+- **Location:** Laatzen, Lower Saxony, Germany (valid German work authorization)
+- **Languages:** Spanish (Native), English (Full Professional), German (Professional Working)
+- **Daily-Driver OS:** Linux
+- **Contact:** tromersebastian@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/tromersebastian/
+- **GitHub:** https://github.com/tromex
+- **Web CV (EN):** https://tromex.github.io/
+- **Web CV (DE):** https://tromex.github.io/index-de.html
+
+## Primary Documents
+- [Full Markdown CV (English)](https://tromex.github.io/cv.md): Complete structured experience, skills, projects, education, and publications in clean Markdown.
+- [HTML CV (English)](https://tromex.github.io/index.html): Human- and print-optimized web CV with embedded Schema.org JSON-LD.
+- [HTML CV (German)](https://tromex.github.io/index-de.html): German version (Lebenslauf) with embedded Schema.org JSON-LD.
+
+## Core Qualifications Summary
+- **Architecture & Processes:** Software System Architecture, Clean Architecture, ASPICE (SWE.3, SWE.4, SWE.5), PlantUML / UML, requirements analysis.
+- **Languages:** C, C++11/C++17, Python, Rust, Zig, Go, C#, JavaScript, SQL, PIC Assembly.
+- **Embedded & RTOS:** Embedded Linux (Ubuntu), QNX Neutrino v7, RIOT-OS, eCos 3.0, NVIDIA Jetson Nano, Microchip PIC16/18, Atmel AVR.
+- **Protocols & Networking:** 100BASE-T1 / BroadR-Reach Automotive Ethernet, CAN Bus, ROS2 (APEX.Grace), HTTP/WebSockets/REST (VW ViWi), TCP/IP, RS485, RS232, SPI, IEEE 802.15.4, OPEN Alliance TC11.
+- **Verification & Build:** Bazel, CMake, GoogleTest, Robot Framework, Valgrind, Wireshark, Scapy, IxNetwork, IxANVL, Git.
+- **Web & Full-Stack:** Python/Flask, Go, SvelteKit, Alpine.js, TailwindCSS, SQLAlchemy, D3.js, Docker / Podman Compose.
+- **Education:** Electronics Engineer (*Ingeniero en Electrónica*, UTN Argentina, 5+ year engineering degree) + Studienarbeit at TU Dresden (DAAD scholarship, German grade 1.3). 3 peer-reviewed IEEE/Springer publications.
