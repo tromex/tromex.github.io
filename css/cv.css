@@ -82,11 +82,48 @@ body {
   line-height: 1.65;
   color: var(--text-primary);
   background-color: var(--bg);
-  background-image:
-    radial-gradient(circle at 12% 0%, var(--bg-accent-soft), transparent 42%),
-    radial-gradient(circle at 88% 8%, var(--bg-emerald-soft), transparent 36%);
-  background-attachment: fixed;
+  position: relative;
   transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#pcb-bg {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.page {
+  position: relative;
+  z-index: 1;
+}
+
+[data-theme="dark"] .hero,
+[data-theme="dark"] .skill-card,
+[data-theme="dark"] .exp-card,
+[data-theme="dark"] .card {
+  background: rgba(15, 23, 42, 0.86);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-color: rgba(56, 189, 248, 0.14);
+}
+
+[data-theme="dark"] .ai-spotlight {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.88) 0%, rgba(12, 34, 58, 0.85) 100%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-color: rgba(56, 189, 248, 0.28);
+}
+
+[data-theme="light"] .hero,
+[data-theme="light"] .skill-card,
+[data-theme="light"] .exp-card,
+[data-theme="light"] .card {
+  background: rgba(255, 255, 255, 0.90);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 
 a {
@@ -823,7 +860,8 @@ button:focus-visible {
 
   .no-print,
   .topbar,
-  .toast {
+  .toast,
+  #pcb-bg {
     display: none !important;
   }
 

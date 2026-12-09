@@ -12,9 +12,7 @@
   }
 
   const saved = localStorage.getItem(THEME_KEY);
-  const prefersDark =
-    window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  applyTheme(saved || (prefersDark ? "dark" : "light"));
+  applyTheme(saved || "dark");
 
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) {
